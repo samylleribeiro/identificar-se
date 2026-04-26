@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Identificação</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Identificação</h1>
+
+        <label for="nome">Nome:</label>
+        <input type="text" id="nome" placeholder="Qual seu nome?">
+        <br><br>
+        <label for="endereço">Endereço:</label>
+        <input type="text" id="endereço" placeholder="Qual a sua cidade e estado?">
+        <br><br>
+        <label for="idade">Idade:</label>
+        <input type="number" id="idade" placeholder="Qual a sua idade?">
+        <br><br>
+        
+        <button onclick="identificar()">identificar</button>
+        
+        <button onclick="limpar()">Limpar</button>
+
+    <h2 id="resultado"></h2>
+   
+    <script src="script.js"></script>
+</body>
+</html>
