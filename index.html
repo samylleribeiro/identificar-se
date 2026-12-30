@@ -2,10 +2,13 @@
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">  
     <title>Identificação</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    <button id="btn-noturno" onclick="toggleDarkMode()">🌙</button> 
+
     <h1>Identificação</h1>
 
         <label for="nome">Nome:</label>
@@ -18,12 +21,14 @@
         <input type="number" id="idade" placeholder="Qual a sua idade?">
         <br><br>
         
-        <button onclick="identificar()">identificar</button>
+    <button onclick="identificar()">Identificar-se</button>
         
-        <button onclick="limpar()">Limpar</button>
-
+    <div class="container-resultado">
     <h2 id="resultado"></h2>
-   
+    </div>   
+
+    <button id="btn-limpar" onclick="limpar()"  style="display: none;">Limpar</button>
+
     <script src="script.js"></script>
 </body>
 </html>
